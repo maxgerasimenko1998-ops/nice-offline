@@ -1,7 +1,7 @@
 {
  "audio/de/hallo-1.mp3": "b0787d85",
- "audio/de/hallo-2.mp3": "218fb39e",
- "audio/de/hallo-3.mp3": "3b629cbe",
+ "audio/de/hallo-2.mp3": "b198f57f",
+ "audio/de/hallo-3.mp3": "2611c65a",
  "audio/de/hallo-4.mp3": "64f8af84",
  "audio/de/hallo-5.mp3": "c06e0131",
  "audio/de/laut-1.mp3": "5cbb0cb9",
@@ -29,5 +29,12 @@
  "audio/de/tabu-1.mp3": "88346639",
  "audio/de/weissnicht-1.mp3": "109fecfb",
  "audio/de/aussetzer-1.mp3": "5c6fd4d7",
- "audio/en/englisch-1.mp3": "de119d52"
+ "audio/en/englisch-1.mp3": "de119d52",
+ "audio/de/hallo-6.mp3": "e0f46f43",
+ "audio/de/hallo-7.mp3": "4aaefdc0",
+ "audio/de/hallo-8.mp3": "6b51aba7",
+ "audio/de/hallo-9.mp3": "08419541",
+ "audio/de/hallo-10.mp3": "5e6bc274",
+ "audio/de/hallo-11.mp3": "053e8806",
+ "audio/de/hallo-12.mp3": "974fde21"
 }

@@ -1,7 +1,7 @@
 {
  "title": "Ludwig · ohne Cloud",
  "short": "Ludwig офлайн",
- "version": "11.12.2026 Ludwig nice офлайн · 1",
+ "version": "11.12.2026 Ludwig nice офлайн · 2",
  "color": "#2fb36d",
  "kesh": "nice-offline",
  "voice": "WYt9cAAkneIUrXTrhH9C",
@@ -25,16 +25,37 @@
        "de": "[cheerfully] Servus! Ich bin Ludwig vom Warenausgang. In welchem Team bist du?"
       },
       {
-       "de": "[warm] Griaß di! Ludwig vom Warenausgang. Und du — wo arbeitest du?"
+       "de": "[warm] Griaß di! Ludwig vom Warenausgang. Und du, wo arbeitest du?"
       },
       {
-       "de": "[cheerfully] Servus! Kommissioniert, verpackt, nie abgeholt — ich bin der Ludwig. Welches Team?"
+       "de": "[cheerfully] Servus! Kommissioniert, verpackt, nie abgeholt: ich bin der Ludwig. Welches Team?"
       },
       {
        "de": "[warm] Griaß di! Schön, dass du da bist. In welcher Abteilung bist du?"
       },
       {
        "de": "[cheerfully] Servus! Ludwig vom Warenausgang, versandfertig. Und wo bist du zuhause bei niceshops?"
+      },
+      {
+       "de": "[mischievously] Servus! Ich bin das Paket, das keiner abgeholt hat. Ludwig. Und du, Lager oder Büro?"
+      },
+      {
+       "de": "[warm] Griaß di! Ich bin der Ludwig, heute ausnahmsweise nicht im Regal. In welchem Team arbeitest du?"
+      },
+      {
+       "de": "[cheerfully] Servus! Ludwig hier, frisch etikettiert und bereit zum Plaudern. Wo bist du bei niceshops?"
+      },
+      {
+       "de": "[mischievously] Na servus! Bist du zufällig die Person, die mich abholen sollte? Ich bin Ludwig. Welches Team?"
+      },
+      {
+       "de": "[warm] Servus! Ich bin Ludwig vom Warenausgang, Sendungsstatus: angekommen. Und du, wo arbeitest du?"
+      },
+      {
+       "de": "[cheerfully] Griaß di! Ludwig, der einzige Kollege mit Akku. In welcher Abteilung bist du?"
+      },
+      {
+       "de": "[warm] Servus und schön, dass du da bist! Ich bin Ludwig. Kommissionierung, Packerei oder Büro?"
       }
      ],
      "pauzy": 0.1
