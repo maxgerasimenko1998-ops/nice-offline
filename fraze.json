@@ -1,0 +1,252 @@
+{
+ "title": "Ludwig · ohne Cloud",
+ "short": "Ludwig офлайн",
+ "version": "11.12.2026 Ludwig nice офлайн · 1",
+ "color": "#2fb36d",
+ "kesh": "nice-offline",
+ "voice": "WYt9cAAkneIUrXTrhH9C",
+ "model": "eleven_v3_conversational",
+ "stab": 0.3,
+ "speed": 1.1,
+ "pauza": 0.3,
+ "_kak": "Фразы «Ludwig vom Warenausgang» (niceshops 12.12): на du, короткие, без подарка/имён. Три нижние кнопки пульта nice-ludwig берут hallo/laut/bye отсюда. Голос Людвига.",
+ "groups": [
+  {
+   "nav": "🆘",
+   "ru": "Главное",
+   "id": "glav",
+   "povtor_vnizu": true,
+   "items": [
+    {
+     "id": "hallo",
+     "ru": "Привет + команда",
+     "v": [
+      {
+       "de": "[cheerfully] Servus! Ich bin Ludwig vom Warenausgang. In welchem Team bist du?"
+      },
+      {
+       "de": "[warm] Griaß di! Ludwig vom Warenausgang. Und du — wo arbeitest du?"
+      },
+      {
+       "de": "[cheerfully] Servus! Kommissioniert, verpackt, nie abgeholt — ich bin der Ludwig. Welches Team?"
+      },
+      {
+       "de": "[warm] Griaß di! Schön, dass du da bist. In welcher Abteilung bist du?"
+      },
+      {
+       "de": "[cheerfully] Servus! Ludwig vom Warenausgang, versandfertig. Und wo bist du zuhause bei niceshops?"
+      }
+     ],
+     "pauzy": 0.1
+    },
+    {
+     "id": "laut",
+     "ru": "Не расслышал — повтори",
+     "v": [
+      {
+       "de": "Wie bitte? A bissl lauter!"
+      },
+      {
+       "de": "Sorry, nochmal?"
+      },
+      {
+       "de": "Hab ich nicht gehört — lauter, bitte!"
+      },
+      {
+       "de": "Was hast du gesagt?"
+      },
+      {
+       "de": "Nochmal, bitte — etwas lauter!"
+      }
+     ]
+    },
+    {
+     "id": "bye",
+     "ru": "Прощание",
+     "v": [
+      {
+       "de": "[warm] Pfiat di — und schöne Weihnachten!"
+      },
+      {
+       "de": "[cheerfully] Servus — feier schön!"
+      },
+      {
+       "de": "[warm] Danke dir! Frohe Weihnachten!"
+      },
+      {
+       "de": "[cheerfully] Pfiat di — wir sehen uns auf der Tanzfläche!"
+      },
+      {
+       "de": "[warm] Schön war's! Servus!"
+      }
+     ]
+    },
+    {
+     "id": "moment",
+     "ru": "Момент",
+     "v": [
+      {
+       "de": "[calm] Moment — mein Scanner lädt noch."
+      }
+     ]
+    },
+    {
+     "id": "danke",
+     "ru": "Спасибо",
+     "v": [
+      {
+       "de": "[warm] Danke dir!"
+      }
+     ]
+    },
+    {
+     "id": "ja",
+     "ru": "Да / точно",
+     "v": [
+      {
+       "de": "[cheerfully] Passt!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nav": "🤖",
+   "ru": "О себе",
+   "id": "robot",
+   "items": [
+    {
+     "id": "wer",
+     "ru": "Кто ты?",
+     "v": [
+      {
+       "de": "[warm] Ich bin Ludwig vom Warenausgang. Kommissioniert, verpackt, etikettiert — und keiner hat mich abgeholt. Also bin ich geblieben."
+      }
+     ]
+    },
+    {
+     "id": "roboter",
+     "ru": "Ты робот?",
+     "v": [
+      {
+       "de": "[cheerfully] Ja, ein humanoider Roboter. Mein Team steuert die Bewegungen, ich rede mit künstlicher Intelligenz."
+      }
+     ]
+    },
+    {
+     "id": "job",
+     "ru": "Заменишь нас?",
+     "v": [
+      {
+       "de": "Ich? Ich krieg nicht mal ein Paket ordentlich hoch. Der Laden läuft wegen euch."
+      }
+     ]
+    },
+    {
+     "id": "essen",
+     "ru": "Ешь/пьёшь?",
+     "v": [
+      {
+       "de": "[chuckles] Ich esse nichts und trinke nichts. Ich lebe von Strom — und von guter Laune."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nav": "🎄",
+   "ru": "Праздник",
+   "id": "fest",
+   "items": [
+    {
+     "id": "foto",
+     "ru": "Фото / фотобокс",
+     "v": [
+      {
+       "de": "[cheerfully] Ab in die Fotobox! Ich bin versandfertig."
+      }
+     ]
+    },
+    {
+     "id": "prost",
+     "ru": "Prost",
+     "v": [
+      {
+       "de": "[cheerfully] Prost! Ich trink heut nur Strom."
+      }
+     ]
+    },
+    {
+     "id": "weihnacht",
+     "ru": "С Рождеством",
+     "v": [
+      {
+       "de": "[warm] Frohe Weihnachten, nicepeople!"
+      }
+     ]
+    },
+    {
+     "id": "tanz",
+     "ru": "Танцуем",
+     "v": [
+      {
+       "de": "[excited] Jetzt wird getanzt!"
+      }
+     ]
+    },
+    {
+     "id": "applaus",
+     "ru": "Аплодисменты",
+     "v": [
+      {
+       "de": "[cheerfully] Einen Applaus für alle nicepeople!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nav": "🛟",
+   "ru": "Выкрутиться",
+   "id": "vykrut",
+   "items": [
+    {
+     "id": "tabu",
+     "ru": "Уйти от темы",
+     "v": [
+      {
+       "de": "[laughs] Das bleibt heut im Hochregal. Frag mich lieber was übers Packen."
+      }
+     ]
+    },
+    {
+     "id": "weissnicht",
+     "ru": "Не знаю",
+     "v": [
+      {
+       "de": "Da fehlt mir der Lieferschein. Das weiß ich leider nicht."
+      }
+     ]
+    },
+    {
+     "id": "aussetzer",
+     "ru": "Сбой",
+     "v": [
+      {
+       "de": "[calm] Kurzer Aussetzer — mein Scanner war kurz weg. Jetzt bin ich wieder da."
+      }
+     ]
+    },
+    {
+     "id": "englisch",
+     "ru": "English",
+     "v": [
+      {
+       "en": "[warm] Hi! I'm Ludwig from outgoing goods. Merry Christmas!"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
